@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Study | Learn Better</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #182848;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            padding: 80px 8%;
+            text-align: center;
+            background: white;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #2f80ed;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #2f80ed;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .section > p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .about {
+            background: white;
+        }
+
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        .submit {
+            width: 100%;
+            padding: 13px;
+            background: #2f80ed;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #182848;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 6px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            📚 Smart Study
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <h1>
+            Learn <span>Smarter</span>, Not Harder
+        </h1>
+
+        <p>
+            Smart Study एक simple educational platform है
+            जहाँ students Mathematics, Science और English
+            को आसान तरीके से सीख सकते हैं।
+        </p>
+
+        <a href="#courses" class="btn">
+            Explore Courses
+        </a>
+
+    </section>
+
+
+    <!-- COURSES -->
+    <section class="section" id="courses">
+
+        <h2>Our Subjects</h2>
+
+        <p>
+            अपनी पसंद का subject चुनें और सीखना शुरू करें।
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="icon">➗</div>
+
+                <h3>Mathematics</h3>
+
+                <p>
+                    Integers, Algebra, Fractions और
+                    दूसरे important topics सीखें।
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">🔬</div>
+
+                <h3>Science</h3>
+
+                <p>
+                    Plants, Human Body, Matter और
+                    Science के interesting topics सीखें।
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon">📖</div>
+
+                <h3>English</h3>
+
+                <p>
+                    Grammar, Vocabulary और
+                    English communication improve करें।
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUIZ -->
+    <section class="section">
+
+        <h2>🧠 Quick Quiz</h2>
+
+        <p>
+            अपनी knowledge test करें।
+        </p>
+
+        <button class="btn" onclick="startQuiz()">
+            Start Quiz
+        </button>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Smart Study का उद्देश्य students को
+            simple और interesting तरीके से पढ़ने में मदद करना है।
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            कोई सवाल है? नीचे message लिखें।
+        </p>
+
+        <div class="contact-box">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+            ></textarea>
+
+            <button
+                class="submit"
+                onclick="sendMessage()"
+            >
+                Send Message
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Smart Study | Demo Website
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function startQuiz() {
+
+            let answer = prompt(
+                "Question: 5 + 5 = ?"
+            );
+
+            if (answer == "10") {
+
+                alert("🎉 Correct Answer!");
+
+            } else {
+
+                alert("❌ Try Again!");
+
+            }
+
+        }
+
+
+        function sendMessage() {
+
+            let name =
+                document.getElementById("name").value;
+
+            let message =
+                document.getElementById("message").value;
+
+            if (name == "" || message == "") {
+
+                alert("Please fill Name and Message.");
+
+            } else {
+
+                alert(
+                    "Thank you, " + name +
+                    "! Your message has been received."
+                );
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
